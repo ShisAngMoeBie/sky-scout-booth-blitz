@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sky Scout: Booth Blitz — Cloud9 x JetBrains Category 3</title>
+<meta name="description" content="60-second booth mini-game: operator peek reaction, utility placement, draft counters. Ends with a scout report card. Original assets, no Riot IP.">
+<link rel="stylesheet" href="styles.css">
+</head><body>
+<header>
+  <div class="brand"><span class="mark" aria-hidden="true">▲</span><div>
+    <h1>Sky Scout: Booth Blitz</h1>
+    <p>60 seconds. Spot the peek. Place the utility. Counter the draft. Get scouted.</p>
+  </div></div>
+  <div class="hud" role="status" aria-live="polite">
+    <span>⏱ <b id="time">60</b>s</span><span>Score <b id="score">0</b></span>
+    <span>Streak <b id="streak">0</b></span><span>Round <b id="round">–</b></span>
+  </div>
+</header>
+<main>
+  <section class="card" id="stage">
+    <p id="prompt">Booth mode: big buttons, keyboard 1–4 / 1–9, touch friendly. Three drill types rotate — reaction, utility placement, draft counter — then a scout report card profiles your tendency.</p>
+    <div id="options" class="options"></div>
+    <p id="feedback" aria-live="polite"></p>
+    <button id="start" class="primary">▶ Start 60s run</button>
+    <button id="reset" class="ghost">Reset</button>
+  </section>
+  <aside class="card">
+    <h2>🏆 Booth leaderboard (this device)</h2>
+    <ol id="board"><li>No runs yet — be first.</li></ol>
+    <h2>How it scouts you</h2>
+    <ul>
+      <li><b>Peek drills</b> → reaction + discipline (decoys punish spray).</li>
+      <li><b>Utility drills</b> → info reading + placement.</li>
+      <li><b>Draft drills</b> → counter-pick speed.</li>
+    </ul>
+    <p class="small">Original mini-game for Cloud9 x JetBrains Category 3 (Event Mini Game). No Riot/Cloud9 assets or names in-game. Built to open/run/test in JetBrains WebStorm — see README + JETBRAINS_EVIDENCE_PLAN.md.</p>
+  </aside>
+</main>
+<footer>Sky Scout: Booth Blitz · zero-cost, offline-capable static build · MIT</footer>
+<script src="game-logic.js"></script>
+<script src="app.js"></script>
+</body></html>
