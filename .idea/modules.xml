@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Starter config only: regenerate by opening this folder in WebStorm/IntelliJ.
-     Do not present this file alone as proof of JetBrains use. -->
 <project version="4">
   <component name="ProjectModuleManager">
-    <modules><module fileurl="file://$PROJECT_DIR$/.idea/cloud9-samb.iml" filepath="$PROJECT_DIR$/.idea/cloud9-samb.iml" /></modules>
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/cloud9-samb.iml" filepath="$PROJECT_DIR$/.idea/cloud9-samb.iml" />
+    </modules>
   </component>
 </project>
